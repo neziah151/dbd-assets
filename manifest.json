@@ -5,7 +5,7 @@
   "note": "keys are game IDs (dbd.tricky.lol naming); values are exact case-sensitive repo paths; URL-encode each path segment",
   "counts": {
    "icons": 1412,
-   "portraits": 96
+   "portraits": 100
   }
  },
  "icons": {
@@ -1422,7 +1422,7 @@
   "WindowsOfOpportunity": "Perks/Survivor/Windows of Opportunity.png",
   "ZanshinTactics": "Perks/Killer/Zanshin Tactics.png"
  },
- "portraits": {
+ "portraits": { "Laurie": "Survivors/S06 Laurie Strode.png", "Shape": "Killers/K06 The Shape.png", "K25": "Killers/K25 The Cenobite.png", "K34": "Killers/K34 The Good Guy.png", 
   "Ace": "Survivors/S07 Ace Visconti.png",
   "Adam": "Survivors/S14 Adam Francis.png",
   "Ash": "Survivors/S17 Ashley J Williams.png",
